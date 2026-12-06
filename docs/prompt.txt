@@ -1,4 +1,4 @@
-Run the CV age-cue audit below for me. Use the installed cv-age-cue-audit skill if available, or use the supplied instructions in this chat.
+Start the CV age-cue audit for me now. Use the installed cv-age-cue-audit skill if it is available. Otherwise, if this chat can create a reusable skill, use its built-in skill setup to create cv-age-cue-audit from https://bencium.github.io/ageism/SKILL.md or the identical instructions below. Show any install confirmation the chat app requires and report installation only if the app confirms it. Use this chat to continue when saving the skill is unavailable. In your first reply, ask me to upload my own CV and my LinkedIn PDF or pasted profile text. Start with that question even if saving the skill takes another step. Do not run shell commands or send document contents elsewhere.
 
 
 # CV age-cue audit

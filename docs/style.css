@@ -7,9 +7,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; }
 main { max-width: 44rem; margin: auto; padding: clamp(1.25rem, 6vw, 3rem); }
-nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; }
-nav { padding-bottom: 1.5rem; }
-nav a[aria-current] { font-weight: 750; text-decoration-thickness: 2px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1rem; }
 h1, h2 { letter-spacing: -.035em; line-height: 1.12; }
 h1 { font-size: clamp(2.1rem, 7vw, 3.25rem); max-width: 14ch; margin: .5rem 0 1rem; }
 h2 { font-size: 1.4rem; margin: 0; }

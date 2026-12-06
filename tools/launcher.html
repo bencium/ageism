@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See what age range your own CV and LinkedIn profile might suggest. Open the guided audit in ChatGPT, Claude or Gemini.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://bencium.github.io/ageism/">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./launch.js?v=2" defer></script>
+  <title>CV age-cue audit</title>
+</head>
+<body>
+  <main>
+    <h1>What age does your CV suggest?</h1>
+    <p>See what a reader might infer from your CV and LinkedIn profile, which details drive that impression, and how strong the evidence is.</p>
+    <p class="muted">Attach your documents inside your chosen chat app. Share only the details you want it to assess.</p>
+
+    <section aria-labelledby="launch-title">
+      <h2 id="launch-title">Start the audit</h2>
+      <p>Choose your chat app. If it opens with an empty message, paste the starter prompt and send it.</p>
+      <div class="actions">
+        <a class="primary" data-launch href="@CHATGPT_URL@">ChatGPT</a>
+        <a class="primary" data-launch href="@CLAUDE_URL@">Claude</a>
+        <a class="primary" data-launch href="@GEMINI_URL@">Gemini</a>
+      </div>
+
+      <details id="starter">
+        <summary>View or copy the starter prompt</summary>
+        <textarea id="prompt" aria-label="Starter prompt" readonly spellcheck="false" rows="8">@STARTER_PROMPT@</textarea>
+        <div class="actions">
+          <button id="copy-prompt" type="button" disabled>Copy prompt</button>
+          <a href="./prompt.txt">Open as plain text</a>
+        </div>
+        <p id="status" aria-live="polite"></p>
+      </details>
+    </section>
+
+    <details>
+      <summary>Install as a reusable skill</summary>
+      <p>Use your app's skill settings to keep the audit for future chats.</p>
+      <ul>
+        <li>ChatGPT and Claude use the <a href="./cv-age-cue-audit.zip" download>skill ZIP</a>. Follow the <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT</a> or <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude</a> upload steps.</li>
+        <li>Gemini accepts <a href="./SKILL.md" download>SKILL.md</a> through its <a href="https://support.google.com/gemini/answer/17094296">Skills settings</a>.</li>
+      </ul>
+    </details>
+
+    <footer><a href="https://github.com/bencium/ageism">View the skill on GitHub</a></footer>
+  </main>
+</body>
+</html>
