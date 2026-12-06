@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See what age range your own CV and LinkedIn profile might suggest. Open the guided audit in ChatGPT, Claude or Gemini.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://bencium.github.io/ageism/">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./launch.js" defer></script>
+  <title>CV age-cue audit</title>
+</head>
+<body>
+  <main>
+    <nav aria-label="Choose your chat app">
+      <a href="?app=chatgpt" id="nav-chatgpt">ChatGPT</a>
+      <a href="?app=claude" id="nav-claude">Claude</a>
+      <a href="?app=gemini" id="nav-gemini">Gemini</a>
+    </nav>
+
+    <h1>What age does your CV suggest?</h1>
+    <p>See what a reader might infer from your CV and LinkedIn profile, which details drive that impression, and how strong the evidence is.</p>
+    <p class="muted">Attach your documents inside your chosen chat app. Share only the details you want it to assess.</p>
+
+    <section aria-labelledby="launch-title">
+      <h2 id="launch-title">Start the audit</h2>
+      <p id="launch-help">Open the starter prompt, then paste it into your chosen chat app.</p>
+      <div class="actions">
+        <a id="open-chat" class="primary" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a>
+        <button id="copy-prompt" type="button" disabled>Copy prompt</button>
+        <a id="open-desktop" hidden>Open Claude Desktop with prompt</a>
+      </div>
+      <p id="status" aria-live="polite"></p>
+
+      <details>
+        <summary>View the starter prompt</summary>
+        <textarea id="prompt" aria-label="Starter prompt" readonly spellcheck="false" rows="8"></textarea>
+        <a href="./prompt.txt">Open the prompt as plain text</a>
+      </details>
+    </section>
+
+    <details>
+      <summary>Install as a reusable skill</summary>
+      <p id="install-help">Download the skill and follow the upload steps for your chat app.</p>
+      <div class="actions">
+        <a id="download" href="./cv-age-cue-audit.zip" download>Download skill ZIP</a>
+        <a id="install-docs" href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt" target="_blank" rel="noopener noreferrer">Installation guide</a>
+      </div>
+    </details>
+
+    <footer><a href="https://github.com/bencium/ageism" target="_blank" rel="noopener noreferrer">View the skill on GitHub</a></footer>
+  </main>
+</body>
+</html>
