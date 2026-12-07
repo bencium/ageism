@@ -26,7 +26,7 @@ template = (root / "tools" / "launcher.html").read_text(encoding="utf-8")
 replacements = {
     "CHATGPT_URL": "https://chatgpt.com/?" + urlencode({"q": prompt}),
     "CLAUDE_URL": "https://claude.ai/new?" + urlencode({"q": prompt}),
-    "GEMINI_URL": "https://gemini.google.com/app?" + urlencode({"prompt": prompt}),
+    "GEMINI_URL": "https://share.gemini.google/bYRZqrCoaBAf",
     "STARTER_PROMPT": prompt,
 }
 for name, value in replacements.items():

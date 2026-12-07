@@ -4,7 +4,7 @@ See what age range your own CV and LinkedIn profile might suggest to a reader. T
 
 ## Open the workflow
 
-Open the [CV age-cue audit launcher](https://bencium.github.io/ageism/) and choose ChatGPT, Claude or Gemini. Each button opens your chat app in the current tab with the starter prompt in the link. Paste and send the copied prompt if the chat opens with an empty message. Attach your own CV and LinkedIn PDF or paste your profile text in the chat.
+Open the [CV age-cue audit launcher](https://bencium.github.io/ageism/) and choose ChatGPT, Claude or Gemini. ChatGPT starts the chat. In Claude, press **Send** on the prefilled prompt. Gemini opens at the upload question. Choose **Continue this chat** to open your own copy before attaching your files. If your account can’t start or continue the chat, the launcher also provides the starter prompt.
 
 ## Install the reusable skill
 
@@ -23,3 +23,5 @@ Research on [implicit cues in CVs](https://doi.org/10.3389/fpsyg.2017.01321) and
 ## Refresh the public downloads
 
 Run `python3 tools/build-release.py` after editing the canonical skill or launcher template. The script regenerates the launch page, starter prompt, standalone skill and ZIP package under `docs/`.
+
+The Gemini link opens a snapshot of the skill and its first question. When the skill changes or the snapshot expires, start a fresh Gemini chat using the updated instructions, share it after the first question, and update `GEMINI_URL` in `tools/build-release.py`. Share the starter before uploading any documents. [Gemini shared chat help](https://support.google.com/gemini/answer/13743730)

@@ -17,14 +17,3 @@ copyButton.addEventListener("click", async () => {
     status.textContent = "Copy the selected prompt.";
   }
 });
-
-for (const link of document.querySelectorAll("[data-launch]")) {
-  link.addEventListener("click", async (event) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (!navigator.clipboard) return;
-
-    event.preventDefault();
-    await copyPrompt().catch(() => {});
-    window.location.assign(link.href);
-  });
-}

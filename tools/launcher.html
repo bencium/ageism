@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="canonical" href="https://bencium.github.io/ageism/">
   <link rel="stylesheet" href="./style.css">
-  <script src="./launch.js?v=2" defer></script>
+  <script src="./launch.js?v=3" defer></script>
   <title>CV age-cue audit</title>
 </head>
 <body>
@@ -18,15 +18,16 @@
 
     <section aria-labelledby="launch-title">
       <h2 id="launch-title">Start the audit</h2>
-      <p>Choose your chat app. If it opens with an empty message, paste the starter prompt and send it.</p>
       <div class="actions">
-        <a class="primary" data-launch href="@CHATGPT_URL@">ChatGPT</a>
-        <a class="primary" data-launch href="@CLAUDE_URL@">Claude</a>
-        <a class="primary" data-launch href="@GEMINI_URL@">Gemini</a>
+        <a class="primary" href="@CHATGPT_URL@">ChatGPT</a>
+        <a class="primary" href="@CLAUDE_URL@">Claude</a>
+        <a class="primary" href="@GEMINI_URL@">Gemini</a>
       </div>
+      <p>In Claude, press <strong>Send</strong> to get the upload question. Gemini shows the question right away. Choose <strong>Continue this chat</strong> before attaching your files.</p>
 
       <details id="starter">
         <summary>View or copy the starter prompt</summary>
+        <p>If your account can’t open or continue the starter, use this prompt in a new chat.</p>
         <textarea id="prompt" aria-label="Starter prompt" readonly spellcheck="false" rows="8">@STARTER_PROMPT@</textarea>
         <div class="actions">
           <button id="copy-prompt" type="button" disabled>Copy prompt</button>
